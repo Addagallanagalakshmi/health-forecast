@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hospital Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="dashboard hospital-dashboard">
+    <h2>🏥 Hospital Dashboard</h2>
+
+    <!-- Alerts received from Officials -->
+    <div class="section">
+      <h3>🚨 Alerts from Officials</h3>
+      <ul id="hospitalAlerts"></ul>
+    </div>
+     <div class="section">
+      <h3>📋 Villager Reports</h3>
+      <h4>Symptoms</h4>
+      <ul id="hospitalSymptomReports"></ul>
+    <!-- Outbreak Monitoring -->
+    <div class="section">
+      <h3>📋 Outbreak Monitoring</h3>
+      <ul id="hospitalOutbreaks"></ul>
+    </div>
+    
+
+    <!-- Preparedness Notes -->
+    <div class="section">
+      <h3>🛠 Preparedness Notes</h3>
+      <form id="preparednessForm">
+        <textarea id="preparednessNote" placeholder="Enter preparedness plan..." required></textarea>
+        <button type="submit">Save Note</button>
+      </form>
+      <ul id="preparednessList"></ul>
+    </div>
+
+    <a href="index.html" class="logout" onclick="logout()">Logout</a>
+  </div>
+  <script src="js/app.js"></script>
+</body>
+</html>

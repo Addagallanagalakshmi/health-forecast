@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Villager Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="dashboard villager-dashboard">
+    <h2>🏡 Villager Dashboard</h2>
+
+    <!-- Report Symptoms -->
+    <div class="section">
+      <h3>📋 Report Symptoms</h3>
+      <form id="symptomForm">
+        <input type="text" id="villageName" placeholder="Enter your village name" required><br><br>
+
+        <label><input type="checkbox" name="symptom" value="Fever"> Fever</label><br>
+        <label><input type="checkbox" name="symptom" value="Vomiting"> Vomiting</label><br>
+        <label><input type="checkbox" name="symptom" value="Diarrhea"> Diarrhea</label><br>
+        <label><input type="checkbox" name="symptom" value="Stomach Pain"> Stomach Pain</label><br><br>
+        
+        <input type="number" id="symptomAffected" placeholder="Number of people affected" min="1" required>
+        <button type="submit">Submit</button>
+      </form>
+      <ul id="symptomList" class="report-list"></ul>
+    </div>
+
+    <!-- Report Water Quality -->
+    <div class="section">
+      <h3>🚰 Report Water Quality</h3>
+      <form id="waterForm">
+        <input type="text" id="waterVillage" placeholder="Enter your village name" required><br><br>
+
+        <label><input type="checkbox" name="water" value="Clean"> Clean</label><br>
+        <label><input type="checkbox" name="water" value="Contaminated"> Contaminated</label><br><br>
+
+        <input type="number" id="waterAffected" placeholder="Number of people affected" min="1" required>
+        <button type="submit">Submit</button>
+      </form>
+      <ul id="waterList" class="report-list"></ul>
+    </div>
+
+    <!-- Season Report -->
+    <div class="section">
+      <h3>🌦️ Season Report</h3>
+      <form id="seasonForm">
+        <input type="text" id="seasonVillage" placeholder="Enter your village name" required><br><br>
+
+        <label><input type="radio" name="season" value="Summer" required> Summer</label><br>
+        <label><input type="radio" name="season" value="Rainy"> Rainy</label><br>
+        <label><input type="radio" name="season" value="Winter"> Winter</label><br>
+        <label><input type="radio" name="season" value="Other"> Other</label><br><br>
+
+        <textarea id="seasonNotes" placeholder="Enter additional notes (optional)" rows="3"></textarea><br>
+
+        <button type="submit">Submit</button>
+      </form>
+      <ul id="seasonList" class="report-list"></ul>
+    </div>
+
+    <!-- Awareness -->
+    <div class="section">
+      <h3>📖 Awareness Content</h3>
+      <ul id="awarenessList" class="report-list"></ul>
+    </div>
+
+    <!-- Alerts -->
+    <div class="section">
+      <h3>🚨 Alerts</h3>
+      <ul id="villagerAlerts" class="report-list"></ul>
+    </div>
+
+    <!-- Logout -->
+    <a href="#" class="logout" onclick="logout()">Logout</a>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

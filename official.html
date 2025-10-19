@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Official Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="dashboard official-dashboard">
+    <h2>🏛 Official Dashboard</h2>
+
+    <!-- Symptom Reports -->
+    <div class="section">
+      <h3>📋 Symptom Reports</h3>
+      <ul id="officialReports"></ul>
+      
+    </div>
+ <div class="section">
+  <h3>🌦️ Season Reports</h3>
+  <ul id="officialSeasonReports"></ul>
+</div>
+
+    <!-- Water Reports -->
+    <div class="section">
+      <h3>🚰 Water Reports</h3>
+      <ul id="officialWaterReports"></ul>
+    </div>
+
+    <!-- Alerts -->
+    <div class="section">
+      <h3>🚨 Send Alert to Hospitals</h3>
+      <form id="alertForm">
+        <input type="text" id="alertMessage" placeholder="Enter alert message" required>
+        <button type="submit">Send Alert</button>
+      </form>
+      <ul id="alertList"></ul>
+    </div>
+
+    <!-- Logout -->
+    <a href="index.html" class="logout" onclick="logout()">Logout</a>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
